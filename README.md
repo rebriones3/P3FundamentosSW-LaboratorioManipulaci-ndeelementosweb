@@ -27,4 +27,4 @@ Aplicación web que amplía el registro de estudiantes trabajado en clase median
 3. No requiere instalación de dependencias: Bootstrap, SweetAlert2 y Toastify se cargan desde CDN.
 
 ## Autor
-[Tu nombre] - [Nombre del curso]
+Estefany Briones - 4to Semestre - Fundamentos de Sistemas Web
